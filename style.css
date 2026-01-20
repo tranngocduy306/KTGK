@@ -1,0 +1,121 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f6f8;
+}
+
+
+.header{
+    background:linear-gradient(90deg,#7d5926,#ac622a);
+    color:white;
+    text-align:center;
+    padding:40px 0;
+}
+.header h1{margin:0;font-size:28px;}
+.header p{margin-top:6px;font-size:13px;}
+
+
+.menu{
+    background:white;
+    border-bottom:1px solid #ddd;
+}
+.menu ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    margin:0;
+    padding:10px 0;
+}
+.menu a{
+    text-decoration:none;
+    color:#2563eb;
+    margin:0 15px;
+    font-size:14px;
+}
+.h1{
+    text-align:left;
+    margin-top:30px;
+    font-size:24px;
+}
+
+.container{
+    width:900px;
+    max-width:95%;
+    margin:30px auto;
+}
+
+
+.cards{
+    display:flex;
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    flex:1;
+    border-radius:6px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.card h3{margin-top:0;}
+.price{color:#2563eb;font-weight:bold;}
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-top:30px;
+    border-radius:6px;
+    overflow:hidden;
+}
+thead{
+    background:#7d5926;
+    color:white;
+}
+th,td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+tr:hover {
+    background-color: #58ed64;
+}
+
+.form{
+    background:white;
+    padding:20px;
+    margin-top:30px;
+    border-radius:6px;
+}
+.form input,.form select{
+    width:100%;
+    padding:10px;
+    margin-bottom:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+.textarea{
+    width:100%;
+    height:12px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    resize:none;
+}
+
+.form button{
+    width:100%;
+    padding:12px;
+    background:#7d5926;
+    color:white;
+    border:none;
+    border-radius:4px;
+}
+
+.footer{
+    background:#1f2937;
+    color:#ccc;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
